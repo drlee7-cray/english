@@ -1,0 +1,27 @@
+[
+    {
+        "id": "pr1",
+        "english": "Let me start by giving you an overview.",
+        "korean": "전체적인 개요를 말씀드리며 시작하겠습니다."
+    },
+    {
+        "id": "pr2",
+        "english": "As you can see from this chart.",
+        "korean": "이 차트에서 보시다시피."
+    },
+    {
+        "id": "pr3",
+        "english": "Let's move on to the next topic.",
+        "korean": "다음 주제로 넘어가겠습니다."
+    },
+    {
+        "id": "pr4",
+        "english": "To summarize what I have said so far.",
+        "korean": "지금까지 말씀드린 내용을 요약하자면."
+    },
+    {
+        "id": "pr5",
+        "english": "I'd be happy to answer any questions.",
+        "korean": "질문에 기꺼이 답변해 드리겠습니다."
+    }
+]

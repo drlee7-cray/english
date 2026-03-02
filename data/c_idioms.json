@@ -1,0 +1,27 @@
+[
+    {
+        "id": "id1",
+        "english": "It's a piece of cake.",
+        "korean": "누워서 떡 먹기야."
+    },
+    {
+        "id": "id2",
+        "english": "Now the ball is in your court.",
+        "korean": "이제 네가 결정할 차례야."
+    },
+    {
+        "id": "id3",
+        "english": "Don't bite off more than you can chew.",
+        "korean": "능력 밖의 일은 무리해서 하지 마."
+    },
+    {
+        "id": "id4",
+        "english": "It hit the nail on the head.",
+        "korean": "정곡을 찔렀어."
+    },
+    {
+        "id": "id5",
+        "english": "Let's jump on the bandwagon.",
+        "korean": "우리도 대세에 합류하자."
+    }
+]

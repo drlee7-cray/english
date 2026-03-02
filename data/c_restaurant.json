@@ -1,0 +1,27 @@
+[
+    {
+        "id": "r1",
+        "english": "Can we get a table for two?",
+        "korean": "두 명 자리 있나요?"
+    },
+    {
+        "id": "r2",
+        "english": "Are you ready to order?",
+        "korean": "주문하시겠어요?"
+    },
+    {
+        "id": "r3",
+        "english": "Could I have the check, please?",
+        "korean": "계산서 좀 주시겠어요?"
+    },
+    {
+        "id": "r4",
+        "english": "Can you pack this to go?",
+        "korean": "이것 좀 포장해 주실 수 있나요?"
+    },
+    {
+        "id": "r5",
+        "english": "This doesn't taste right.",
+        "korean": "맛이 좀 이상해요."
+    }
+]

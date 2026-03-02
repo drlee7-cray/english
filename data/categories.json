@@ -1,0 +1,142 @@
+[
+    {
+        "id": "c_greetings",
+        "icon": "👋",
+        "name": "인사 및 안부",
+        "desc": "다양한 상황의 인사말",
+        "baseCoin": 10
+    },
+    {
+        "id": "c_emotions",
+        "icon": "😢",
+        "name": "감정 상태",
+        "desc": "내 기분을 영어로",
+        "baseCoin": 12
+    },
+    {
+        "id": "c_workplace",
+        "icon": "💼",
+        "name": "직장생활",
+        "desc": "퇴근, 미팅 필수 표현",
+        "baseCoin": 15
+    },
+    {
+        "id": "c_travel",
+        "icon": "✈️",
+        "name": "여행/쇼핑",
+        "desc": "비행기, 호텔 이용하기",
+        "baseCoin": 18
+    },
+    {
+        "id": "c_daily",
+        "icon": "☕",
+        "name": "일상생활",
+        "desc": "밥 시간, 부탁하기",
+        "baseCoin": 22
+    },
+    {
+        "id": "c_health",
+        "icon": "🏥",
+        "name": "건강/병원",
+        "desc": "아플 때 증상 말하기",
+        "baseCoin": 26
+    },
+    {
+        "id": "c_restaurant",
+        "icon": "🍔",
+        "name": "식당/카페",
+        "desc": "주문하고 식사하기",
+        "baseCoin": 30
+    },
+    {
+        "id": "c_hobbies",
+        "icon": "🎨",
+        "name": "취미/여가",
+        "desc": "휴일과 취미 생활",
+        "baseCoin": 35
+    },
+    {
+        "id": "c_emergency",
+        "icon": "🚨",
+        "name": "긴급상황",
+        "desc": "도움 요청하기",
+        "baseCoin": 40
+    },
+    {
+        "id": "c_relationships",
+        "icon": "💖",
+        "name": "관계/친구",
+        "desc": "친밀한 사이 대화",
+        "baseCoin": 45
+    },
+    {
+        "id": "c_discussion",
+        "icon": "🗣️",
+        "name": "의견/토론",
+        "desc": "내 생각 정리해서 말하기",
+        "baseCoin": 50
+    },
+    {
+        "id": "c_presentation",
+        "icon": "📊",
+        "name": "발표/설득",
+        "desc": "공식적인 자리에서 발표",
+        "baseCoin": 55
+    },
+    {
+        "id": "c_negotiation",
+        "icon": "🤝",
+        "name": "협상/밀당",
+        "desc": "비즈니스 협상",
+        "baseCoin": 60
+    },
+    {
+        "id": "c_complaints",
+        "icon": "😠",
+        "name": "불만/항의",
+        "desc": "정중하지만 단호하게",
+        "baseCoin": 65
+    },
+    {
+        "id": "c_interviews",
+        "icon": "👔",
+        "name": "면접/어필",
+        "desc": "내 장점 어필하기",
+        "baseCoin": 75
+    },
+    {
+        "id": "c_trends",
+        "icon": "📈",
+        "name": "트렌드/이슈",
+        "desc": "시사 문제 논하기",
+        "baseCoin": 85
+    },
+    {
+        "id": "c_idioms",
+        "icon": "🧩",
+        "name": "관용구/숙어",
+        "desc": "원어민 찐 숙어",
+        "baseCoin": 100
+    },
+    {
+        "id": "c_slang",
+        "icon": "😎",
+        "name": "슬랭/줄임말",
+        "desc": "요즘 핫한 표현",
+        "baseCoin": 115
+    },
+    {
+        "id": "c_debates",
+        "icon": "⚖️",
+        "name": "찬반논쟁",
+        "desc": "깊이 있는 대화",
+        "baseCoin": 130
+    },
+    {
+        "id": "c_philosophy",
+        "icon": "🌌",
+        "name": "철학/인생",
+        "desc": "추상적, 깊은 이야기",
+        "baseCoin": 160
+    }
+]

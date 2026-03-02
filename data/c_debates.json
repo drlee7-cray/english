@@ -1,0 +1,27 @@
+[
+    {
+        "id": "db1",
+        "english": "On the other hand.",
+        "korean": "다른 한편으로는."
+    },
+    {
+        "id": "db2",
+        "english": "There are pros and cons to this approach.",
+        "korean": "이 방식에는 장단점이 있습니다."
+    },
+    {
+        "id": "db3",
+        "english": "I strongly object to that argument.",
+        "korean": "그 주장에 강력히 반대합니다."
+    },
+    {
+        "id": "db4",
+        "english": "It's essentially a double-edged sword.",
+        "korean": "그건 본질적으로 양날의 검입니다."
+    },
+    {
+        "id": "db5",
+        "english": "Evidence suggests otherwise.",
+        "korean": "증거는 다르게 말하고 있습니다."
+    }
+]

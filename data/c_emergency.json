@@ -1,0 +1,27 @@
+[
+    {
+        "id": "em1",
+        "english": "Can someone help me?",
+        "korean": "누가 저 좀 도와주시겠어요?"
+    },
+    {
+        "id": "em2",
+        "english": "I lost my passport.",
+        "korean": "여권을 잃어버렸어요."
+    },
+    {
+        "id": "em3",
+        "english": "Call an ambulance right now.",
+        "korean": "지금 당장 구급차를 불러주세요."
+    },
+    {
+        "id": "em4",
+        "english": "Is there a hospital near here?",
+        "korean": "근처에 병원이 있나요?"
+    },
+    {
+        "id": "em5",
+        "english": "Please contact the police.",
+        "korean": "경찰에 연락해 주세요."
+    }
+]

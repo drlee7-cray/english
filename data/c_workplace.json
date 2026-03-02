@@ -1,0 +1,27 @@
+[
+    {
+        "id": "w1",
+        "english": "Let's call it a day.",
+        "korean": "오늘은 여기까지 하죠. (퇴근)"
+    },
+    {
+        "id": "w2",
+        "english": "I can't make it to the meeting.",
+        "korean": "회의에 참석 못 하겠어요."
+    },
+    {
+        "id": "w3",
+        "english": "Keep me updated.",
+        "korean": "계속 진행 상황 알려주세요."
+    },
+    {
+        "id": "w4",
+        "english": "I'll look into it right away.",
+        "korean": "당장 알아볼게요."
+    },
+    {
+        "id": "w5",
+        "english": "We are behind schedule.",
+        "korean": "우리 일정이 지연되고 있어요."
+    }
+]

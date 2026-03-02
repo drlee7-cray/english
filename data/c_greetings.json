@@ -1,0 +1,7 @@
+[
+    { "id": "g1", "english": "How's it going?", "korean": "어떻게 지내?" },
+    { "id": "g2", "english": "Long time no see.", "korean": "오랜만이야." },
+    { "id": "g3", "english": "What have you been up to?", "korean": "요즘 어떻게 지냈어?" },
+    { "id": "g4", "english": "It's been a while.", "korean": "정말 오랜만이네요." },
+    { "id": "g5", "english": "How have you been?", "korean": "그동안 어떻게 지냈어?" }
+]

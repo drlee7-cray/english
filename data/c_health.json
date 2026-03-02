@@ -1,0 +1,27 @@
+[
+    {
+        "id": "h1",
+        "english": "I have a splitting headache.",
+        "korean": "머리가 깨질 듯이 아파요."
+    },
+    {
+        "id": "h2",
+        "english": "My nose is stuffed up.",
+        "korean": "코가 꽉 막혔어요."
+    },
+    {
+        "id": "h3",
+        "english": "I think I'm coming down with a cold.",
+        "korean": "감기 기운이 있는 것 같아요."
+    },
+    {
+        "id": "h4",
+        "english": "My throat is sore.",
+        "korean": "목이 따가워요."
+    },
+    {
+        "id": "h5",
+        "english": "I need to see a doctor.",
+        "korean": "진찰을 받아봐야겠어요."
+    }
+]

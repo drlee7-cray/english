@@ -1,0 +1,27 @@
+[
+    {
+        "id": "co1",
+        "english": "I'd like to make a complaint.",
+        "korean": "불만 사항을 접수하고 싶습니다."
+    },
+    {
+        "id": "co2",
+        "english": "This product is defective.",
+        "korean": "이 제품은 불량입니다."
+    },
+    {
+        "id": "co3",
+        "english": "I demand a full refund.",
+        "korean": "전액 환불을 요구합니다."
+    },
+    {
+        "id": "co4",
+        "english": "The service was unacceptable.",
+        "korean": "서비스가 형편없었습니다."
+    },
+    {
+        "id": "co5",
+        "english": "I'd like to speak to your manager.",
+        "korean": "매니저와 통화하고 싶습니다."
+    }
+]

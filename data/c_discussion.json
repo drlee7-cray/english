@@ -1,0 +1,27 @@
+[
+    {
+        "id": "di1",
+        "english": "In my opinion, it's not a good idea.",
+        "korean": "제 생각에는 좋은 생각이 아닌 것 같아요."
+    },
+    {
+        "id": "di2",
+        "english": "I see your point, but I disagree.",
+        "korean": "무슨 말씀이신지 알겠지만, 전 동의하지 않아요."
+    },
+    {
+        "id": "di3",
+        "english": "From my perspective, this is crucial.",
+        "korean": "제 관점에서는 이게 매우 중요해요."
+    },
+    {
+        "id": "di4",
+        "english": "Let's look at the bigger picture.",
+        "korean": "더 큰 그림을 봅시다."
+    },
+    {
+        "id": "di5",
+        "english": "That's exactly how I feel.",
+        "korean": "제 생각도 정확히 그래요."
+    }
+]

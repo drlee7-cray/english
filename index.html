@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <!-- 상단 헤더: 코인, 진행도 등 -->
+    <header class="top-bar" id="topBar" style="display: none;">
+        <div class="user-info">
+            <div class="avatar-thumbnail" id="avatarThumbnail">🐶</div>
+            <div class="streak-box">🔥 <span id="streakCount">0</span>일 연속</div>
+        </div>
+        <div class="currency-box">
+            <span class="coin-icon">💰</span>
+            <span id="coinCount">0</span>
+        </div>
+    </header>
+
+    <!-- 인트로 화면 -->
+    <main id="introScreen" class="screen active intro-bg">
+        <div class="intro-content">
+            <h1 class="intro-title">🎉 English<br>Learning</h1>
+            <p class="intro-subtitle">지금 바로 즐거운 영어 학습을 시작하세요!</p>
+            <div class="intro-character">🐶</div>
+            <button id="enterAppBtn" class="btn-3d btn-primary btn-large intro-btn">🚀 학습 시작하기</button>
+        </div>
+    </main>
+
+    <!-- 메인 화면 -->
+    <main id="mainScreen" class="screen">
+        <!-- 3D 캐릭터 전시 영역 -->
+        <section class="character-showcase">
+            <div class="character-platform">
+                <div class="character-3d" id="mainCharacter">🐶</div>
+                <div class="platform-shadow"></div>
+            </div>
+            <button id="openShopBtn" class="btn-3d btn-secondary">상점 (캐릭터)</button>
+        </section>
+
+        <!-- 징검다리 스테이지 선택 영역 -->
+        <section class="stage-selection">
+            <h2 class="section-title">학습 스테이지</h2>
+            <div class="stepping-stone-path" id="categoryGrid">
+                <!-- 징검다리 버튼들이 동적으로 추가됨 -->
+            </div>
+        </section>
+    </main>
+
+    <!-- 학습 화면 (단어 배열 및 말하기) -->
+    <main id="gameScreen" class="screen">
+        <header class="game-header">
+            <button id="backBtn" class="btn-3d btn-icon">⬅️</button>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+                <div class="progress-text"><span id="currentQuestionIdx">1</span> / <span id="totalQuestions">20</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="question-section card-3d">
+            <h3 class="korean-text" id="koreanText">여기에 한글 뜻이 나옵니다.</h3>
+
+            <!-- 듣기 버튼 -->
+            <div class="audio-controls" id="audioControls">
+                <button id="listenBtn" class="btn-3d btn-circle">🔊</button>
+                <button id="listenSlowBtn" class="btn-3d btn-circle slow">🐢</button>
+            </div>
+        </section>
+
+        <!-- 정답 입력칸 -->
+        <section class="answer-section">
+            <div class="answer-box" id="answerBox">
+                <span class="placeholder">단어를 순서대로 클릭하여 문장을 완성하세요.</span>
+            </div>
+        </section>
+
+        <!-- 단어 조각 버튼들 -->
+        <section class="word-pieces-section" id="wordPiecesBox">
+            <!-- 단어 조각들이 동적으로 추가됨 -->
+        </section>
+
+        <!-- 말하기/초기화 버튼 -->
+        <section class="action-section">
+            <button id="checkBtn" class="btn-3d btn-primary btn-large" disabled>정답 확인</button>
+            <button id="speakBtn" class="btn-3d btn-action btn-large">🎤 말하기 (녹음)</button>
+            <button id="resetWordBtn" class="btn-3d btn-danger">초기화</button>
+            <button id="nextBtn" class="btn-3d btn-primary btn-large" style="display: none;">다음 문제로 ➡️</button>
+            <div id="speechResult" class="speech-feedback"></div>
+        </section>
+    </main>
+
+    <!-- 상점 팝업 -->
+    <div class="modal" id="shopModal">
+        <div class="modal-content card-3d">
+            <button class="close-btn" id="closeShopBtn">✖</button>
+            <h2>캐릭터 상점 🏬</h2>
+            <p>보유 코인: <span id="shopCoinCount">0</span> 💰</p>
+            <div class="shop-grid" id="shopGrid">
+                <!-- 캐릭터 목록이 동적으로 추가됨 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 결과 팝업 -->
+    <div class="modal" id="resultModal">
+        <div class="modal-content card-3d text-center">
+            <h2 id="resultTitle">스테이지 클리어! 🌟</h2>
+            <div class="stars-display" id="resultStars">⭐⭐⭐⭐⭐</div>
+            <p id="resultText">완벽하게 마스터했습니다!</p>
+            <div class="reward-box">
+                획득 코인: +<span id="rewardCoins">0</span> 💰
+            </div>
+            <button id="resultOkBtn" class="btn-3d btn-primary btn-large">확인</button>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

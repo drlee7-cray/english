@@ -1,0 +1,27 @@
+[
+    {
+        "id": "ne1",
+        "english": "We are open to negotiation.",
+        "korean": "저희는 협상할 의향이 있습니다."
+    },
+    {
+        "id": "ne2",
+        "english": "Is that your final offer?",
+        "korean": "그게 최종 제안이신가요?"
+    },
+    {
+        "id": "ne3",
+        "english": "I think we can find a middle ground.",
+        "korean": "절충안을 찾을 수 있을 것 같습니다."
+    },
+    {
+        "id": "ne4",
+        "english": "That's a bit out of our budget.",
+        "korean": "그건 저희 예산을 좀 벗어나네요."
+    },
+    {
+        "id": "ne5",
+        "english": "Let's sleep on it and decide tomorrow.",
+        "korean": "하룻밤 자면서 생각해 보고 내일 결정합시다."
+    }
+]

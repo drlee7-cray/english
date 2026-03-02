@@ -1,0 +1,27 @@
+[
+    {
+        "id": "t1",
+        "english": "I'd like to book a flight.",
+        "korean": "비행기 표를 예약하고 싶어요."
+    },
+    {
+        "id": "t2",
+        "english": "Do you have any rooms available?",
+        "korean": "빈 방 있나요?"
+    },
+    {
+        "id": "t3",
+        "english": "Where is the nearest subway station?",
+        "korean": "가장 가까운 지하철역이 어디죠?"
+    },
+    {
+        "id": "t4",
+        "english": "Can I get a discount?",
+        "korean": "할인받을 수 있나요?"
+    },
+    {
+        "id": "t5",
+        "english": "Keep the change.",
+        "korean": "잔돈은 가지세요."
+    }
+]

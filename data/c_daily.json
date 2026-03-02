@@ -1,0 +1,27 @@
+[
+    {
+        "id": "d1",
+        "english": "What's for dinner?",
+        "korean": "저녁 메뉴가 뭐야?"
+    },
+    {
+        "id": "d2",
+        "english": "I'm craving some spicy food.",
+        "korean": "매운 음식이 땡기네."
+    },
+    {
+        "id": "d3",
+        "english": "Can you do me a favor?",
+        "korean": "부탁 하나 들어줄래?"
+    },
+    {
+        "id": "d4",
+        "english": "I'll take care of it.",
+        "korean": "내가 처리할게."
+    },
+    {
+        "id": "d5",
+        "english": "It's on the tip of my tongue.",
+        "korean": "생각날 듯 말 듯 해."
+    }
+]

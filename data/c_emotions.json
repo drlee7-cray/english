@@ -1,0 +1,27 @@
+[
+    {
+        "id": "e1",
+        "english": "I'm feeling under the weather.",
+        "korean": "오늘 컨디션이 좀 안 좋아."
+    },
+    {
+        "id": "e2",
+        "english": "I'm so thrilled right now.",
+        "korean": "나 지금 너무 신나."
+    },
+    {
+        "id": "e3",
+        "english": "Don't beat yourself up.",
+        "korean": "너무 자책하지 마."
+    },
+    {
+        "id": "e4",
+        "english": "I'm extremely exhausted.",
+        "korean": "나 너무 지쳤어."
+    },
+    {
+        "id": "e5",
+        "english": "It completely slipped my mind.",
+        "korean": "깜빡 잊어버렸네."
+    }
+]

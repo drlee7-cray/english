@@ -1,0 +1,27 @@
+[
+    {
+        "id": "ho1",
+        "english": "What do you do for fun?",
+        "korean": "취미가 뭐예요?"
+    },
+    {
+        "id": "ho2",
+        "english": "I usually work out at the gym.",
+        "korean": "보통 헬스장에서 운동해요."
+    },
+    {
+        "id": "ho3",
+        "english": "Are you into movies?",
+        "korean": "영화 보는 거 좋아하세요?"
+    },
+    {
+        "id": "ho4",
+        "english": "I'm a big fan of baseball.",
+        "korean": "저 야구 엄청 좋아해요."
+    },
+    {
+        "id": "ho5",
+        "english": "I have been reading a lot lately.",
+        "korean": "요즘 책을 많이 읽고 있어요."
+    }
+]
